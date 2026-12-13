@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Tideledger — 36 Species, 5 Waters, 12 Baits, 9 Rods, 7-Day Market</title>
+<style>
+  html, body { margin: 0; padding: 0; background: #0a2e42; height: 100%; }
+  body { display: flex; align-items: center; justify-content: center; min-height: 100vh;
+         font-family: "Trebuchet MS", Verdana, sans-serif; }
+  #wrap { width: min(1280px, 100vw); }
+  canvas { display: block; width: 100%; height: auto; border-radius: 10px;
+           box-shadow: 0 18px 60px rgba(0,0,0,0.55); cursor: pointer; background: #7ed6f7; }
+  #foot { color: #bfe9ff; text-align: center; padding: 8px 4px 14px; font-size: 14px; font-weight: 700; }
+</style>
+</head>
+<body>
+<div id="wrap">
+  <canvas id="game" width="1280" height="720"></canvas>
+  <div id="foot">Tideledger: hold mouse / SPACE to cast, hook on BITE!, reel against the tension, sell at the dusk market. Keys 1-5 waters, B bait, L logbook, M market, H help.</div>
+</div>
+<script type="module" src="./src/main.js"></script>
+</body>
+</html>
